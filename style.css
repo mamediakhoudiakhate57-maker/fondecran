@@ -1,0 +1,65 @@
+/*img{
+    border-radius: 12px;
+    border-color: black;
+    flex-direction: center;
+    margin-left: 40%;
+    width:300px ;
+    height: 575px;
+}*/
+body{
+    background-color:pink;
+    padding-left: 0;
+    margin: 0;
+}
+.phone {
+    border: 5px solid black;
+    height: 570px;
+    border-radius: 25px;
+    position: relative;
+    margin-top: 50px ;
+    margin-left: 40%;
+    width: 300px;
+    background-color: white;
+   background-image: url(img/WhatsApp\ Image\ 2026-03-05\ at\ 10.57.16.jpeg);
+    background-size: cover;
+    box-shadow: 0 30px 30px black;
+   
+}
+.bas{
+    color: white;
+   margin-left: 12px;
+  align-content: center;
+}
+
+.photo{
+    display: flex;
+    margin-left: 65%;
+    margin-top: -27px;
+    gap: 4px;
+}
+.heure{
+  
+   font-size: 55px ;
+   color: white;
+   margin-left: 90px;
+    
+}
+.text{
+  
+      color: white;
+   margin-left: 50px;
+}
+.centre{
+    margin-top: 110px;
+  margin-bottom: 10px;
+}
+.date{
+   margin-top: 6px;
+      color: white;
+   margin-left: 110px; 
+}
+.camera{
+    margin-top: 97%;
+    margin-left: 270px;
+}
+
